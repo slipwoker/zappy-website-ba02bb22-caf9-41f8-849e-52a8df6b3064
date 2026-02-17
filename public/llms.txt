@@ -1,0 +1,65 @@
+# תורת אברהם אבינו — Generative Engine Optimization Map
+
+> A תוכן תורני ורוחני business.
+
+---
+
+## Pages
+
+### בית
+https://-ba02bb22.zappy5.app
+
+### אודות
+https://-ba02bb22.zappy5.app/about
+
+### ספרייה
+https://-ba02bb22.zappy5.app/library
+
+### צור קשר
+https://-ba02bb22.zappy5.app/contact
+
+### Products
+https://-ba02bb22.zappy5.app/products
+המוצרים שלנו - תורת אברהם אבינו
+
+### Product Detail
+https://-ba02bb22.zappy5.app/product/:slug
+פרטי המוצר - תורת אברהם אבינו
+
+### Category
+https://-ba02bb22.zappy5.app/category/:slug
+מוצרים - תורת אברהם אבינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-ba02bb22.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-ba02bb22.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-ba02bb22.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About תורת אברהם אבינו
+תורת אברהם אבינו is a business in the תוכן תורני ורוחני industry.
+
+## Target Audience
+קהל רחב המעוניין בתוכן תורני, שיעורי תורה וחיזוק באמונה
+
+## Industry
+תוכן תורני ורוחני
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-ba02bb22.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-ba02bb22.zappy5.app/robots.txt
